@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+.fontfamily{
+    font-family: "Fugaz One", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    /* border: 2px solid red; */
+    height: 100vh;
+    background: url("/src/assets/background.jpg");
+    /* width: 100vw; */
+    
+}
+
+.bdr{
+  border:2px solid red ;  
+}
+
+#root{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  align-items: center;
+
+}
